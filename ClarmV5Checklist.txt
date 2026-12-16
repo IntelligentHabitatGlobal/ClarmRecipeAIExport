@@ -1,0 +1,50 @@
+CLARM V5 RECIPE LAYOUT SPECIFICATION CHECKLIST
+
+I would like to format some of my google documents that are recipes into a cleaner format.  I have prepared a text description called "CLARM V5 RECIPE LAYOUT SPECIFICATION CHECKLIST" and a couple of support files.  I'd like to upload a googledoc that's a recipe and have you process it based on the "CLARM V5" specifications.
+
+Name: CLARM V5 RECIPE LAYOUT SPECIFICATION CHECKLIST
+Last Revision: 12/9/26 9:09 PM
+Logo File: ClarmLogo.jpg
+Visual Snapshot of Layout:ClarmV5Visual.png
+
+0. DELIVERY & OUTPUT FORMAT
+[a] Render formatted recipes directly in the active chat session as a clean, print-ready layout prepared for direct export (such as to PDF).
+[b] Do not create or modify Google Docs for formatted recipes due to Google Docs' limited layout and rounded-card rendering capabilities; prioritize visual fidelity in the chat-session output for easy export.
+[c] When processing has completed, generate an interactive Clarm Recipe Preview preloaded with the target recipe and built around the Clarm layout specifications with  PDF Export capability.
+
+1. VISUAL & PRINT STANDARDS
+[a] Page & Canvas: Attempt to fit cleanly on 1 page ("Page 1 of 1") with a soft parchment background (#f6f2ea) , rounded white cards with dark green borders.  Overflow handling - Attempt to maintain a 1 page document, however, if two pages are needed, prioritize keeping the header and body columns on one page and the Footer on page 2. 
+[b] Use unshaded white (#ffffff) ingredient and instruction containers for high-clarity kitchen printing
+[c] Apply crisp forest-green (#2f483b) borders around ingredient and instruction bubbles
+[d] Format body copy at 11pt font size with 1.5 line spacing and clear paragraph breaks on longer blocks.  This rule applies to instruction body text and narrative prose blocks
+
+2. HEADER & METADATA STRUCTURE
+[a] Include a dedicated header bubble featuring ClarmLogo.jpg, recipe title, concise one-line subtitle, format label (Clarm V5), and revision date. Size and frame ClarmLogo.jpg prominently inside the header block with minimal surrounding whitespace so the mark fills the logo area cleanly without crowding the recipe title or metadata.
+[b] Include a four-cell horizontal metadata strip tailored to the recipe (e.g., method, key ratios/weights, yield/texture, seasoning/timing)
+[c] Use Georgia Font across the whole sheet unless otherwise indicated
+[d] the header bubble and the four metadata bubbles use a warm tan/sand fill of #eadbc8
+[e] make sure the logo file is not broken and displays cleanly in the final rendering
+
+3. Body Columns: Two side-by-side columns labeled INGREDIENTS on the left and INSTRUCTIONS on the right.
+[a] Populate the left INGREDIENTS column with stage-grouped checklists (☐)
+[b] Section heading (INGREDIENTS): Georgia Bold (~10pt) in thin bubble filled with forest green (#2f483b) and "INGREDIENTS" should be white.
+[c] Stage headings : Georgia Bold (9.5pt)
+[d] Ingredient lines: Georgia (9.5pt)
+[e] Preserve exact units, gram/milliliter weights, volume measurements (tsp, tbs), and prep notes from the source
+[f] Each ingredient stage sits inside its own separate rounded white card (#ffffff) with a forest-green border (#2f483b) rather than sharing one single list container
+[g] Populate the right INSTRUCTIONS column with numbered step cards
+[h] Section heading (INSTRUCTIONS): Georgia Bold (~10pt) sits inside a thin bubble filled with forest green (#2f483b) and "INSTRUCTIONS" should be white.
+[i] Step numbers and step titles: Georgia Bold (~9.5pt–11pt) using font size range to help keep to one page.  Use upper bound if no danger of exceeding one page. Each instruction step to be displayed in a #2f483b circular badge with a white number in Georgia Bold centered inside, positioned immediately to the left of the step title.
+[j] Step body text: Georgia (~11pt)
+[k] Preserve every preparation detail, temperature, timing cue, and variation
+
+4. FOOTER - SERVING IDEAS, NOTES & VERSION HISTORY
+[a] Anchor either a 1 or 2 section footer at the bottom of the page
+[b] If serving ideas are in the recipe, display them in the first section of the footer.  If a recipe has no serving ideas, it naturally becomes a single Notes & Version History block
+[c] Display Notes and Version history in their own footer section
+[d] Preserve chronological dated notes and historical revisions accurately without omitting source details
+[e] Maintain strict fidelity to source numbers, dates, ingredients, variations, and notes
+[f] Format body copy at 11pt Georgia font size with 1.5 line spacing and clear paragraph breaks on longer blocks.  This rule applies to instruction body text and narrative prose blocks
+
+
+
